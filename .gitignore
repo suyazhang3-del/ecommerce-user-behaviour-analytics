@@ -1,0 +1,26 @@
+# Secrets
+.env
+*.pem
+*.key
+
+# Private or raw data
+data/private_*
+data/raw/
+*.xlsx
+*.xls
+
+# Generated outputs
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
